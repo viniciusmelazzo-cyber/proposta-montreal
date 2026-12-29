@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Melazzo Consultoria · proposta para o Grupo Montreal</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Jet Oil e Bartô: proposta da Melazzo Consultoria para o Grupo Montreal.">
+<meta name="theme-color" content="#1d1d1b">
+<meta name="format-detection" content="telephone=no">
+<meta name="author" content="Melazzo Consultoria Empresarial Ltda">
+<meta property="og:title" content="Jet Oil + Bartô · proposta para o Grupo Montreal">
+<meta property="og:description" content="Aplicativo, plataforma e assistente de IA para a troca de óleo. Proposta da Melazzo Consultoria.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A192F'/%3E%3Cpath transform='translate(13 15) scale(.0616)' fill='%23C8A25C' fill-rule='evenodd' d='M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z'/%3E%3C/svg%3E">
+<link rel="preload" href="fontes/saira-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Saira;font-style:italic;font-weight:700;font-display:swap;src:url(fontes/saira-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:Saira;font-style:italic;font-weight:800;font-display:swap;src:url(fontes/saira-latin-800-italic.woff2) format("woff2")}
+@font-face{font-family:Lato;font-weight:400;font-display:swap;src:url(fontes/lato-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Lato;font-weight:700;font-display:swap;src:url(fontes/lato-latin-700-normal.woff2) format("woff2")}
+:root{--vm:#e30613;--ve:#b3050f;--pt:#1d1d1b;--no:#0b0b0a;--co:#f0f0ef;--ob:#d9d9d6;--li:#c6c6c3;--nv:#0a192f;--au:#c8a25c;
+--lado:max(20px,calc((100vw - 1140px)/2),calc(env(safe-area-inset-left) + 14px),calc(env(safe-area-inset-right) + 14px));--curva:cubic-bezier(.2,.8,.2,1);
+--mu:#c6c6c3;--pn:#262624;--ln:#3b3b38}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--pt)}
+body{margin:0;background:var(--pt);color:#fff;font:400 17px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Saira,Lato,Arial,sans-serif;font-style:italic;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,82px);font-weight:800}
+h2{font-size:clamp(29px,4.2vw,52px);font-weight:800;max-width:20ch}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+p{margin:0;max-width:66ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--vm);outline-offset:3px}
+.mu{color:var(--mu)}
+.lead{font-size:clamp(18px,2vw,21px)}
+.nota{font-size:14px;color:var(--mu)}
+
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;z-index:40;background:var(--vm)}
+.top{position:sticky;top:0;z-index:30;background:var(--pt);display:flex;align-items:center;gap:20px;padding:calc(12px + env(safe-area-inset-top)) var(--lado) 12px;border-bottom:4px solid var(--vm);box-shadow:inset 0 -2px 0 #fff}
+.top>a{flex:0 0 auto}.top img{height:26px;width:auto}
+.top nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{font-size:14px;color:var(--mu);text-decoration:none;padding:9px 11px;white-space:nowrap;min-height:40px}
+.top nav a:hover{color:#fff}
+.top nav a.on{color:#fff;background:var(--vm);clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
+
+section{position:relative;scroll-margin-top:62px;padding:clamp(64px,9vw,112px) var(--lado);display:flex;flex-direction:column;gap:26px}
+.cl{background:var(--co);color:var(--pt);--mu:#5a5a56;--pn:#fff;--ln:var(--li)}
+.vm{background:var(--vm);--mu:#fff}
+
+#inicio{min-height:min(94svh,900px);justify-content:flex-end;overflow:hidden;background:var(--no)}
+#inicio>*{position:relative}
+#inicio picture{position:absolute;inset:0}
+#inicio picture img{width:100%;height:100%;object-fit:cover;animation:zoom 14s var(--curva) both}
+#inicio picture::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,10,.96) 8%,rgba(11,11,10,.72) 48%,rgba(11,11,10,.35))}
+@keyframes zoom{from{transform:scale(1.09)}to{transform:none}}
+.selo{display:flex;align-items:center;flex-wrap:wrap;gap:14px 18px}
+.selo{padding-top:6px}.selo img{height:26px;width:auto}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 28px;background:var(--vm);color:#fff;font:italic 700 17px/1.2 Saira,sans-serif;text-decoration:none;border:0;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:background .2s}
+.btn:hover{background:var(--ve)}
+.btn.b{background:#fff;color:var(--pt)}.btn.b:hover{background:var(--ob)}
+
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--pn);border:1px solid var(--ln);padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.big{font:italic 800 clamp(32px,4.2vw,50px)/1 Saira,sans-serif;font-variant-numeric:tabular-nums}
+
+.eg{border-top:2px solid var(--vm)}
+.eg>div{display:grid;grid-template-columns:minmax(170px,.8fr) 1.3fr 1.3fr;gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--ln)}
+.eg h3{color:inherit}
+.fala{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px;padding:26px 0;border-top:1px solid var(--ln)}
+.fala q{font:italic 700 clamp(20px,2.3vw,28px)/1.25 Saira,sans-serif;quotes:"“" "”"}
+
+.est{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;line-height:1.3;padding:4px 10px;border:1px solid currentColor}
+.est.ok{background:var(--pt);color:#fff;border-color:var(--pt)}
+.est.te{background:transparent}
+.est.px{background:transparent;border-style:dashed}
+section:not(.cl) .est.ok{background:#fff;color:var(--pt);border-color:#fff}
+
+.ctl{display:grid;gap:22px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.ctl label{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.ctl b{font:italic 800 26px/1.2 Saira,sans-serif;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--vm);height:34px;margin:0}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));background:var(--pt);color:#fff;--mu:#c6c6c3}
+.res>div{padding:24px;border-left:1px solid #3b3b38;display:flex;flex-direction:column;gap:6px}
+.res>div:last-child{background:var(--vm);--mu:#fff}
+.res .big{font-size:clamp(30px,3.1vw,42px);white-space:nowrap}
+.res small{font-size:14px;color:var(--mu)}
+
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--lado));padding:2px var(--lado)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;min-height:44px;background:transparent;border:1px solid var(--ln);padding:9px 18px;font-weight:700;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--vm);border-color:var(--vm);color:#fff}
+.jan{background:var(--pt);border:1px solid var(--ln);box-shadow:0 30px 60px -34px rgba(0,0,0,.6)}
+.jan::before{content:"jet-oil.melazzo.co";display:block;padding:8px 16px;font-size:13px;color:#c6c6c3}
+.jan img{width:100%;aspect-ratio:1440/900;object-fit:cover;object-position:top}
+.tela{display:grid;grid-template-columns:2.3fr 1fr;gap:34px;align-items:center}
+.tela>div:last-child{display:flex;flex-direction:column;gap:12px}
+.fones{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*var(--lado));padding:6px var(--lado) 18px;scrollbar-width:thin;scrollbar-color:var(--vm) transparent}
+.fones figure{flex:0 0 clamp(210px,23vw,258px);margin:0;scroll-snap-align:center}
+.fones img{border:7px solid #000;border-radius:34px;width:100%;box-shadow:0 0 0 1px #4a4a46}
+.fones figcaption{padding-top:12px;font-size:15px;color:var(--mu)}
+
+.chat{background:var(--co);color:var(--pt);padding:20px;display:flex;flex-direction:column;gap:12px;min-height:400px;border-top:5px solid var(--vm)}
+.chat header{font-weight:700;border-bottom:1px solid var(--li);padding-bottom:10px}
+.chat header small{display:block;font-weight:400;color:#5a5a56}
+.bal{max-width:88%;padding:12px 16px;background:#fff;align-self:flex-start;font-size:16px;line-height:1.5;border-radius:0 12px 12px 12px;animation:surge .45s var(--curva) both;animation-delay:var(--d,0s)}
+.bal.eu{align-self:flex-end;background:var(--pt);color:#fff;border-radius:12px 0 12px 12px}
+.bal b.t{display:block;font-size:13px;color:var(--ve)}
+@keyframes surge{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.tar{border-top:1px solid var(--ln)}
+.tar>div{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--ln)}
+
+.via{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 34px;counter-reset:v}
+.via li{border-top:4px solid var(--pt);padding-top:14px;counter-increment:v;display:flex;flex-direction:column;gap:8px}
+.via li::before{content:counter(v);font:italic 800 34px/1 Saira,sans-serif;color:var(--vm)}
+
+.barras{display:flex;flex-direction:column;gap:24px}
+.fx{display:grid;grid-template-columns:minmax(210px,300px) 1fr;gap:6px 26px;align-items:center}
+.fx i{display:block;position:relative;height:34px;background:#30302d}
+.fx i::before{content:"";position:absolute;top:0;bottom:0;left:var(--a);width:max(6px,calc(var(--b) - var(--a)));background:var(--cor,#c6c6c3)}
+.fx b{font-variant-numeric:tabular-nums}
+.fx small{display:block;color:var(--mu);font-size:14px}
+
+.soma{border-top:3px solid var(--pt)}
+.soma>div{display:grid;grid-template-columns:1fr auto;gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--ln)}
+.soma p{grid-column:1;color:var(--mu);font-size:16px}
+.soma .v{font:italic 700 21px/1.2 Saira,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.soma .tt{border-bottom:0}
+.preco{background:var(--pt);color:#fff;--mu:#c6c6c3;--ln:#3b3b38;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px 48px;align-items:center;border-left:10px solid var(--vm)}
+.preco .n{font:italic 800 clamp(50px,8vw,100px)/.95 Saira,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pg{padding:14px 0;border-top:1px solid var(--ln)}
+.pg b{font:italic 700 23px/1.3 Saira,sans-serif}
+.pl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--ln);background:var(--pn)}
+.pl>div{padding:26px;border-left:1px solid var(--ln);display:flex;flex-direction:column;gap:8px;transition:background .3s,color .3s}
+.pl>div:first-child{border-left:0}
+.pl>div.on{background:var(--vm);color:#fff;--mu:#fff}
+.pl .big small{font:400 16px Lato,sans-serif}
+ul.l{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+ul.l li::marker{color:var(--vm)}
+
+.sit{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center}
+#fim{background:var(--nv);--pn:rgba(255,255,255,.05);--ln:rgba(200,162,92,.4)}
+#fim .mz{height:34px;width:auto;align-self:flex-start}
+#fim a:not(.btn){color:var(--au)}
+.rod{background:var(--nv);border-top:1px solid rgba(200,162,92,.4);color:#dfe6ee;font-size:14px;padding:18px var(--lado) calc(18px + env(safe-area-inset-bottom));text-align:center}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--curva),transform .7s var(--curva)}
+.js .rv.in{opacity:1;transform:none}
+.js .fx i::before{transform:scaleX(0);transform-origin:left;transition:transform 1s .2s var(--curva)}
+.js .in .fx i::before,.js .in.fx i::before{transform:none}
+@media(min-width:560px) and (max-width:1020px){.res{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .tela,.sit,.preco,.fala{grid-template-columns:1fr}
+ .eg>div{grid-template-columns:1fr}
+ .pl{grid-template-columns:1fr}.pl>div{border-left:0;border-top:1px solid var(--ln)}.pl>div:first-child{border-top:0}
+ .fx{grid-template-columns:1fr}
+ #fim .card a{display:inline-block;padding:9px 0}
+ .top{gap:12px}.top img{height:20px}
+}
+@media(max-width:600px){.jan{overflow-x:auto}.jan::before{position:sticky;left:0;width:200px}.jan img{width:780px;max-width:none}}
+@media(max-width:420px){.soma>div{grid-template-columns:1fr}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.js .fx i::before{transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<div class="prog" id="prog"></div>
+<header class="top">
+  <a href="#inicio"><img src="img/montreal-logo-fundo-preto.svg" width="142" height="26" alt="Montreal"></a>
+  <nav id="nav" aria-label="Capítulos">
+    <a href="#resumo">Resumo</a><a href="#ouvimos">O que ouvimos</a><a href="#conta">A conta</a><a href="#pronto">O que está pronto</a><a href="#barto">Bartô</a><a href="#caminho">O caminho</a><a href="#mercado">Mercado</a><a href="#investimento">Investimento</a><a href="#mensal">Mensalidade</a><a href="#entra">Como entra</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <picture><source media="(max-width:700px)" srcset="img/posto-noite-celular.webp"><img src="img/posto-noite.webp" width="2200" height="1344" alt="Posto Montreal à noite" fetchpriority="high"></picture>
+  <h1>A placa entra.<br>O óleo certo sai.<br>O cliente volta.</h1>
+  <p class="lead">O Jet Oil e o Bartô juntos: aplicativo, plataforma de gestão e um assistente de IA para a troca de óleo do Grupo Montreal.</p>
+  <p class="mu">Isto não é um PDF. É para clicar e mexer nos números. Leva uns dez minutos.</p>
+  <div class="btns"><a class="btn" href="#resumo">Começar</a><a class="btn b" href="#pronto">Ver as telas</a></div>
+  <div class="selo"><span class="mu">Uma proposta</span><img class="mz" src="img/melazzo.png" width="136" height="26" alt="Melazzo"></div>
+</section>
+
+<section id="resumo" class="cl">
+  <h2>O que entregamos e o que vocês ganham</h2>
+  <p class="lead">A maior parte já está construída. Esta proposta leva o que está pronto para dentro do posto, com a equipe usando.</p>
+  <div class="eg rv">
+    <div><h3>Aplicativo Jet Oil</h3><p>Publicado na App Store, para iPhone e iPad.</p><p><b>Ganho:</b> a agenda e a fila de atendimento no bolso de quem está no box.</p></div>
+    <div><h3>Plataforma de gestão</h3><p>Treze áreas no navegador: do balcão ao painel do dono.</p><p><b>Ganho:</b> cada troca registrada vira histórico, estoque e motivo para chamar o cliente de volta.</p></div>
+    <div><h3>Bartô</h3><p>Assistente de IA no WhatsApp da equipe. Recebe a placa e devolve o óleo, a especificação e os litros.</p><p><b>Ganho:</b> quem não conhece motor atende com a mesma base de quem conhece.</p></div>
+    <div><h3>Site do Grupo Montreal</h3><p>Postos, lavanderia, construção e LimCap em um endereço só.</p><p><b>Ganho:</b> o grupo se apresenta do tamanho que tem.</p></div>
+  </div>
+</section>
+
+<section id="ouvimos">
+  <h2>O que ouvimos de vocês</h2>
+  <p class="lead">As frases são da nossa conversa de novembro. Cada uma virou uma parte do sistema.</p>
+  <div>
+    <div class="fala rv"><q>A maioria das pessoas hoje não sabe motor, não sabe nome.</q><p>Por isso a consulta começa pela placa. Se a placa não resolver, o sistema usa a base própria, e o Bartô pergunta o que falta antes de indicar.</p></div>
+    <div class="fala rv"><q>Ver o estoque pra não ficar vendendo o que não tem.</q><p>Por isso a tela mostra a situação do produto junto com a indicação, e o estoque baixa quando a troca é registrada.</p></div>
+    <div class="fala rv"><q>O óleo tem um vencimento… deu seis meses… vem cá que eu tenho um ponto pra você trocar.</q><p>Por isso toda troca já nasce com a data da próxima, por prazo ou por quilometragem.</p></div>
+    <div class="fala rv"><q>A gente faz um CRM, primeiramente.</q><p>Por isso o cliente se cadastra sozinho no registro da troca, com carros, histórico e quem está atrasado.</p></div>
+  </div>
+</section>
+
+<section id="conta" class="cl">
+  <h2>Quanto vale o cliente que volta</h2>
+  <p class="lead">Ainda não temos os números de vocês. Os valores abaixo são um palpite nosso para começar. Arraste até ficar com a cara do posto.</p>
+  <div class="ctl rv">
+    <label>Trocas de óleo por mês, somando os postos<b id="o-t"></b><input type="range" id="i-t" min="50" max="1500" step="10" value="400"></label>
+    <label>Valor médio de uma troca<b id="o-v"></b><input type="range" id="i-v" min="120" max="600" step="10" value="280"></label>
+    <label>Trocas a mais por mês, a cada 100, com o lembrete<b id="o-r"></b><input type="range" id="i-r" min="0" max="30" value="10"></label>
+    <label>Serviço a mais, a cada 100 trocas (filtro, aditivo, palheta)<b id="o-s"></b><input type="range" id="i-s" min="0" max="50" value="15"></label>
+    <label>Valor médio desse serviço<b id="o-x"></b><input type="range" id="i-x" min="20" max="200" step="5" value="55"></label>
+    <label>De cada R$ 100 vendidos, quanto sobra depois do produto<b id="o-m"></b><input type="range" id="i-m" min="10" max="70" value="40"></label>
+  </div>
+  <div class="res rv" aria-live="polite">
+    <div><small>Venda a mais por mês</small><span class="big" id="r-f"></span></div>
+    <div><small>Sobra a mais por mês</small><span class="big" id="r-l"></span></div>
+    <div><small id="r-mt">Mensalidade</small><span class="big" id="r-m"></span></div>
+    <div><small id="r-pt">Fica com vocês, por mês</small><span class="big" id="r-g"></span><small id="r-p"></small></div>
+  </div>
+  <p class="nota">É uma simulação, não uma promessa. A mensalidade usada é a da faixa que cabe no volume escolhido, contando 1,5 consulta por troca. No piloto, trocamos o palpite pelo número medido.</p>
+</section>
+
+<section id="pronto">
+  <h2>O que já está pronto</h2>
+  <p class="lead">Estas são telas reais do sistema publicado. Nomes, placas, preços e números são de demonstração.</p>
+  <div class="tabs" role="tablist" aria-label="Telas da plataforma" id="tabs"></div>
+  <div class="tela rv">
+    <div class="jan" tabindex="0" role="group" aria-label="Tela da plataforma"><img id="t-img" src="img/balcao.webp" width="1440" height="900" alt=""></div>
+    <div role="tabpanel" id="t-pn" aria-live="polite"><h3 id="t-h"></h3><p id="t-p"></p><p class="mu" id="t-g"></p></div>
+  </div>
+  <div style="padding-top:34px;display:flex;flex-direction:column;gap:14px">
+    <h3 style="font-size:clamp(25px,3vw,36px)">No iPhone e no iPad, pela App Store</h3>
+    <p class="mu">O aplicativo se chama Jet Oil Equipe. Está publicado e é gratuito para baixar. O acesso é por convite.</p>
+    <div class="btns"><a class="btn b" href="https://apps.apple.com/br/app/jet-oil-equipe/id6846044374" target="_blank" rel="noopener">Abrir na App Store</a></div>
+  </div>
+  <div class="fones" tabindex="0" role="group" aria-label="Telas do aplicativo no iPhone">
+    <figure><img src="img/ip-painel.webp" width="560" height="1218" loading="lazy" alt="Painel do posto no iPhone"><figcaption>O que pede atenção agora</figcaption></figure>
+    <figure><img src="img/ip-agenda.webp" width="560" height="1218" loading="lazy" alt="Agenda do box no iPhone"><figcaption>A agenda do box, por horário</figcaption></figure>
+    <figure><img src="img/ip-atendimento.webp" width="560" height="1218" loading="lazy" alt="Fila de atendimento no iPhone"><figcaption>Quem está esperando resposta</figcaption></figure>
+    <figure><img src="img/ip-orcamentos.webp" width="560" height="1218" loading="lazy" alt="Orçamentos no iPhone"><figcaption>Quantos orçamentos viraram troca</figcaption></figure>
+  </div>
+  <div class="sit rv" style="padding-top:34px">
+    <a href="https://montreal.melazzo.co/" target="_blank" rel="noopener"><img src="img/site.jpg" width="1200" height="630" loading="lazy" alt="Site do Grupo Montreal"></a>
+    <div style="display:flex;flex-direction:column;gap:14px"><h3 style="font-size:clamp(25px,3vw,36px)">O site do grupo</h3><p>Já está no ar para aprovação, com as páginas do grupo, dos postos, da lavanderia, da construção e do LimCap.</p><div class="btns"><a class="btn b" href="https://montreal.melazzo.co/" target="_blank" rel="noopener">Visitar o site</a></div></div>
+  </div>
+</section>
+
+<section id="barto" class="cl">
+  <h2>Bartô, o colega que conhece óleo</h2>
+  <p class="lead">Ele fica no grupo de WhatsApp da equipe. Indica uma opção só, diz de onde ela veio e, quando não tem base segura, avisa e não indica.</p>
+  <div class="tabs" role="tablist" aria-label="Exemplos de conversa" id="ctabs"></div>
+  <div class="grid g2" style="gap:34px">
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div>
+      <h3 style="padding-bottom:14px">Em que ponto cada tarefa está</h3>
+      <div class="tar">
+        <div><span>Consulta por placa: texto, áudio ou foto</span><span class="est ok">Em uso no piloto</span></div>
+        <div><span>Consulta sem placa: modelo, ano e motor</span><span class="est ok">Em uso no piloto</span></div>
+        <div><span>Manual da montadora e três tabelas de aplicação</span><span class="est ok">Em uso, ampliando</span></div>
+        <div><span>Filtro de óleo</span><span class="est te">Cobertura parcial</span></div>
+        <div><span>Produto da prateleira e preço do litro</span><span class="est te">Em teste</span></div>
+        <div><span>Histórico do carro e quem está na hora de voltar</span><span class="est te">Construído, a liberar</span></div>
+        <div><span>Lançar a troca, saldo do estoque e orçamento</span><span class="est px">Próxima etapa</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="nota">O Bartô fala com a equipe, não com o cliente final. Não fecha venda, não dá desconto e não muda preço. Quem faz a troca continua conferindo o rótulo. As conversas acima são exemplos.</p>
+</section>
+
+<section id="caminho" class="cl" style="padding-top:0">
+  <h2>Da placa até a próxima troca</h2>
+  <p class="lead">O posto conquista uma vez. O sistema cuida para que a pessoa lembre de voltar.</p>
+  <ol class="via rv">
+    <li><h3>A placa chega</h3><p>No balcão ou no grupo, com o Bartô.</p></li>
+    <li><h3>O cliente escolhe</h3><p>A tela mostra até duas opções de óleo, os filtros e o total, em letra grande.</p></li>
+    <li><h3>A troca é registrada</h3><p>Quilometragem, valor e pagamento. O estoque baixa junto.</p></li>
+    <li><h3>A etiqueta vai no WhatsApp</h3><p>Óleo usado, data e quando voltar. Dois dias depois, o pedido de nota.</p></li>
+    <li><h3>O lembrete sai na hora certa</h3><p>Por prazo ou quilometragem, com horários livres para marcar.</p></li>
+    <li><h3>Quem sumiu recebe convite</h3><p>Campanha para quem está atrasado, com limite por dia e saída respeitada.</p></li>
+  </ol>
+  <p class="nota">Os passos 1 a 3 já funcionam no sistema publicado, com dados de demonstração. As mensagens dos passos 4 a 6 estão programadas e começam a sair quando ligarmos o número de WhatsApp do posto.</p>
+</section>
+
+<section id="mercado">
+  <h2>Quanto o mercado cobra por partes disso</h2>
+  <p class="lead">Não achamos no Brasil um produto pronto que junte os três. Então comparamos parte por parte.</p>
+  <div class="barras rv">
+    <h3>Para colocar no ar</h3>
+    <div class="fx"><span>Aplicativo sob medida <small>por sistema, projeto médio (<a href="https://uds.com.br/blog/?p=8597" target="_blank" rel="noopener">UDS, 2023</a>)</small></span><div><b>R$ 120 mil a R$ 195 mil</b><i style="--a:61.5%;--b:100%"></i></div></div>
+    <div class="fx"><span>Agente de IA sob medida <small>com sistemas ligados (<a href="https://algoritmodiario.com/quanto-custa-agente-de-ia-2026" target="_blank" rel="noopener">Algoritmo Diário, 2026</a>)</small></span><div><b>R$ 15 mil a R$ 50 mil</b><i style="--a:7.7%;--b:25.6%"></i></div></div>
+    <div class="fx"><span>Agente de WhatsApp semipronto <small>só o atendimento (<a href="https://www.fmakers.com.br/blog/quanto-custa-agente-de-ia-para-whatsapp" target="_blank" rel="noopener">Flow Makers, 2026</a>)</small></span><div><b>R$ 8 mil a R$ 25 mil</b><i style="--a:4.1%;--b:12.8%"></i></div></div>
+    <div class="fx"><span><b>Jet Oil + Bartô + site</b> <small>tudo desta proposta</small></span><div><b>R$ 27,8 mil</b><i style="--a:0%;--b:14.3%;--cor:var(--vm)"></i></div></div>
+  </div>
+  <div class="barras rv" style="padding-top:22px">
+    <h3>Por mês</h3>
+    <div class="fx"><span>Sistema pronto de oficina <small>nenhum dos sete cita IA que indica o óleo pela placa (<a href="https://hackceleration.com/pt/labs/melhor/programa-para-oficina-mecanica" target="_blank" rel="noopener">Hackceleration, 2026</a>)</small></span><div><b>R$ 80 a R$ 540</b><i style="--a:1.8%;--b:12%"></i></div></div>
+    <div class="fx"><span>Agente de IA sob medida <small>operação mensal (<a href="https://algoritmodiario.com/quanto-custa-agente-de-ia-2026" target="_blank" rel="noopener">Algoritmo Diário, 2026</a>)</small></span><div><b>R$ 1.000 a R$ 3.000</b><i style="--a:22.3%;--b:66.8%"></i></div></div>
+    <div class="fx"><span><b>Jet Oil + Bartô</b> <small>IA e consulta de placa incluídas</small></span><div><b id="mk-m"></b><i id="mk-b" style="--cor:var(--vm)"></i></div></div>
+  </div>
+  <p class="nota">São faixas publicadas por empresas do setor. Servem como ordem de grandeza, não como cotação.</p>
+</section>
+
+<section id="investimento" class="cl">
+  <h2>O que entra e quanto vale</h2>
+  <div class="soma rv" id="soma"></div>
+  <div class="preco rv">
+    <div><p class="mu">Implementação completa para o Grupo Montreal</p><div class="n" id="p-final"></div><p class="mu" id="p-de"></p></div>
+    <div>
+      <div class="pg"><b id="p-6"></b><p class="mu">Sem juros, uma parcela por mês</p></div>
+      <div class="pg"><b id="p-av"></b><p class="mu">À vista, com 10% de desconto</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mensal" class="cl" style="padding-top:0">
+  <h2>A mensalidade acompanha o uso</h2>
+  <p class="lead">Uma consulta é um pedido de óleo por placa ou modelo. Mova para o volume que vocês esperam.</p>
+  <div class="ctl rv" style="grid-template-columns:minmax(0,560px)"><label>Consultas por mês, somando os postos<b id="o-c"></b><input type="range" id="i-c" min="50" max="3000" step="50" value="600"></label></div>
+  <div class="pl rv" id="planos"></div>
+  <div class="grid g2">
+    <div><h3 style="padding-bottom:12px">Já está na mensalidade</h3><ul class="l"><li>Uso da IA e consulta de placa, dentro da faixa</li><li>Aplicativo, plataforma e Bartô no ar</li><li>Suporte, correções e atualização da base de óleos</li><li>Acompanhamento do consumo, com aviso antes de mudar de faixa</li></ul></div>
+    <div><h3 style="padding-bottom:12px">Sem surpresa na conta</h3><ul class="l"><li>Começa quando o primeiro posto estiver usando</li><li>Se o mês passar do limite, vale o preço da faixa seguinte só naquele mês</li><li>Acima de 3.000 consultas, combinamos antes</li><li>Chip e linha do WhatsApp ficam por conta do posto</li></ul></div>
+  </div>
+</section>
+
+<section id="entra">
+  <h2>Como entra no posto</h2>
+  <p class="lead">Um posto primeiro. Os outros entram depois que este estiver rodando bem.</p>
+  <div class="grid g3 rv">
+    <div class="card"><h3>1. Preparar</h3><p class="mu">Semanas 1 e 2</p><ul class="l"><li>Produtos, preços e estoque reais</li><li>Horários do box e feriados</li><li>Corrigir e cancelar troca registrada, com trava contra registro em dobro</li><li>Apagar os dados de um cliente quando ele pedir</li></ul></div>
+    <div class="card"><h3>2. Piloto em um posto</h3><p class="mu">Semanas 3 a 6</p><ul class="l"><li>Número de WhatsApp ligado e testado</li><li>Equipe treinada no balcão e no grupo do Bartô</li><li>Medição de uso, acerto e tempo</li></ul></div>
+    <div class="card"><h3>3. Demais postos</h3><p class="mu">Depois do aceite do piloto</p><ul class="l"><li>Um posto por vez, com o estoque de cada um</li><li>Lembretes e campanhas em ritmo</li><li>Resumo da semana para a direção</li></ul></div>
+  </div>
+  <div class="grid g2" style="padding-top:26px;gap:34px">
+    <div><h3 style="padding-bottom:12px">O que precisamos de vocês</h3><ul class="l"><li>Escolher o posto do piloto</li><li>Uma pessoa que aprove óleo, produto e preço</li><li>O arquivo de estoque do Petros</li><li>Um número de WhatsApp para o posto</li><li>A lista de quem entra no grupo do Bartô</li></ul></div>
+    <div><h3 style="padding-bottom:12px">Combinados</h3><ul class="l"><li>Nota fiscal e caixa continuam no Petros</li><li>Os dados de clientes e trocas são de vocês e podem ser entregues em arquivo</li><li>Dados pessoais tratados conforme a LGPD, com regras no contrato</li><li>A indicação do óleo é apoio técnico e não substitui o manual do carro</li><li>Reajuste anual pelo IPCA. Proposta válida por 30 dias</li></ul></div>
+  </div>
+</section>
+
+<section id="fim">
+  <img class="mz" src="img/melazzo.png" width="177" height="34" alt="Melazzo">
+  <h2>O sistema está no ar. Falta o primeiro posto.</h2>
+  <p class="lead">Se fizer sentido, o próximo passo é escolher onde o piloto começa.</p>
+  <div class="btns"><a class="btn" href="https://wa.me/message/54OL2YNNO4DHG1" target="_blank" rel="noopener">Conversar no WhatsApp</a></div>
+  <div class="grid g2" style="padding-top:20px">
+    <div class="card"><h3>Quem propõe</h3><p>Melazzo Consultoria Empresarial Ltda<br>CNPJ 57.460.598/0001-19, Uberlândia/MG<br>Vinícius Melazzo<br><a href="mailto:contato@melazzo.co">contato@melazzo.co</a><br>(34) 9 9228-2778<br><a href="https://melazzo.co" target="_blank" rel="noopener">melazzo.co</a></p></div>
+    <div class="card"><h3>Autoria e uso deste material</h3><p>A proposta, as telas, os textos e as calculadoras são de autoria da Melazzo Consultoria Empresarial Ltda. O material é apresentado ao Grupo Montreal para avaliação e não deve ser repassado a terceiros sem autorização. As marcas citadas pertencem aos seus donos.</p></div>
+  </div>
+</section>
+<footer class="rod">Desenvolvido por Melazzo Consultoria</footer>
+
+<script>
+/* ===== VALORES DA PROPOSTA: mude só aqui ===== */
+const ITENS=[
+ ['Plataforma de gestão','Balcão, agenda, atendimento, clientes, orçamentos, estoque, preços, campanhas, painel e relatórios.',14000],
+ ['Bartô, assistente de IA','Grupo da equipe, consulta por texto, áudio e foto, base técnica e ajuste com a equipe.',9000],
+ ['Aplicativo iPhone e iPad','Jet Oil Equipe publicado e mantido na App Store.',5000],
+ ['Entrada nos postos','Dados reais, WhatsApp ligado, treinamento, piloto e ajustes antes de abrir.',4000],
+ ['Site do Grupo Montreal','Cinco páginas, no computador e no celular.',3000]];
+const FINAL=27800, PARCELAS=6, AVISTA=.10;
+const FAIXAS=[[300,1490],[1000,2490],[3000,4490]];
+/* ============================================= */
+const $=i=>document.getElementById(i),N=(v,d=0)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}),R=(v,d=0)=>(v<0?'-':'')+'R$ '+N(Math.abs(v),d);
+const faixa=c=>FAIXAS.find(f=>c<=f[0])||FAIXAS[FAIXAS.length-1];
+const CHEIO=ITENS.reduce((s,i)=>s+i[2],0);
+$('soma').innerHTML=ITENS.map(i=>`<div><h3>${i[0]}</h3><span class="v">${R(i[2])}</span><p>${i[1]}</p></div>`).join('')+`<div class="tt"><h3>Soma dos itens</h3><span class="v">${R(CHEIO)}</span></div>`;
+$('p-final').textContent=R(FINAL);$('p-de').textContent=`Desconto de ${R(CHEIO-FINAL)} sobre a soma dos itens`;
+$('p-6').textContent=`${PARCELAS} × ${R(Math.floor(FINAL/PARCELAS*100)/100,2)}`;$('p-av').textContent=R(FINAL*(1-AVISTA));
+$('mk-m').textContent=`${R(FAIXAS[0][1])} a ${R(FAIXAS[2][1])}`;
+$('mk-b').style.setProperty('--a',FAIXAS[0][1]/4490*100+'%');$('mk-b').style.setProperty('--b',Math.min(100,FAIXAS[2][1]/4490*100)+'%');
+
+function planos(){const c=+$('i-c').value,f=faixa(c);$('o-c').textContent=N(c);
+ $('planos').innerHTML=FAIXAS.map(x=>`<div class="${x===f?'on':''}"><h3>Até ${N(x[0])} consultas</h3><span class="big">${R(x[1])}<small> por mês</small></span><p class="mu">Cerca de ${N(Math.round(x[0]/26))} por dia de trabalho</p></div>`).join('')}
+function conta(){const v=k=>+$('i-'+k).value,t=v('t'),tk=v('v'),r=v('r'),s=v('s'),x=v('x'),m=v('m');
+ $('o-t').textContent=N(t);$('o-v').textContent=R(tk);$('o-r').textContent='+'+r;$('o-s').textContent='+'+s;$('o-x').textContent=R(x);$('o-m').textContent=R(m);
+ const fat=t*r/100*tk+t*s/100*x,lu=fat*m/100,f=faixa(t*1.5),g=lu-f[1];
+ $('r-f').textContent=R(fat);$('r-l').textContent=R(lu);$('r-m').textContent=R(f[1]);$('r-mt').textContent=`Mensalidade, até ${N(f[0])} consultas`;
+ $('r-g').textContent=R(g);$('r-pt').textContent=g>0?'Fica com vocês, por mês':'Ainda falta para pagar, por mês';
+ const me=Math.ceil(FINAL/g);$('r-p').textContent=g>0?(me>60?'A implementação leva mais de 5 anos para se pagar neste cenário':`A implementação se paga em cerca de ${me} ${me>1?'meses':'mês'}`):'Com estes números, a conta não fecha'}
+['t','v','r','s','x','m'].forEach(k=>$('i-'+k).addEventListener('input',conta));$('i-c').addEventListener('input',planos);conta();planos();
+
+function abas(cx,dados,cb){const el=$(cx);el.innerHTML=dados.map((d,i)=>`<button type="button" role="tab" aria-selected="${!i}" tabindex="${i?-1:0}">${d}</button>`).join('');const b=[...el.children];
+ const ir=(i,fo)=>{b.forEach((e,j)=>{e.setAttribute('aria-selected',i===j);e.tabIndex=i===j?0:-1});if(fo){b[i].focus();}el.scrollTo({left:b[i].offsetLeft-el.clientWidth/2+b[i].offsetWidth/2,behavior:'smooth'});cb(i)};
+ b.forEach((e,i)=>{e.onclick=()=>ir(i);e.onkeydown=k=>{const d={ArrowRight:1,ArrowLeft:-1}[k.key];if(d){k.preventDefault();ir((i+d+b.length)%b.length,1)}}});cb(0)}
+const TELAS=[
+ ['Balcão','balcao','A resposta inteira numa tela','Digita a placa e recebe as opções de óleo, os filtros do carro, a mão de obra, o estoque e o total.','A indicação mostra de onde veio e quais tabelas confirmam.'],
+ ['Tela do cliente','cliente','O cliente vê e escolhe','Letra grande, até duas opções e os serviços que ele pode incluir.','O preço muda na frente dele, e a escolha segue para o registro.'],
+ ['Hoje','hoje','O dia começa aqui','Agenda, quem precisa de resposta e o fechamento do dia.','Quem chega para trabalhar sabe por onde começar.'],
+ ['Atendimento','atendimento','Ninguém fica esperando sem aviso','Fila com o tempo de espera, a conversa e quem assumiu.','Depois de dez minutos, o sistema está programado para avisar o gerente.'],
+ ['Estoque','estoque','O que tem e o que comprar','Quantidade, limite mínimo e sugestão de compra pelo giro das trocas.','Recebe o relatório do Petros em arquivo.'],
+ ['Painel','painel','Os números do posto','Acerto das placas, orçamentos que viraram troca e retorno depois do lembrete.','Cada número vem comparado com o período anterior.'],
+ ['Relatórios','relatorios','O mês em uma página','Trocas, faturamento, valor médio, óleos e motores mais atendidos.','Imprime ou salva em PDF.']];
+abas('tabs',TELAS.map(t=>t[0]),i=>{const t=TELAS[i];$('t-img').src=`img/${t[1]}.webp`;$('t-img').alt='Tela '+t[0]+' do Jet Oil, com dados de demonstração';$('t-h').textContent=t[2];$('t-p').textContent=t[3];$('t-g').textContent=t[4]});
+const CH=[
+ ['Com a placa',[['eu','Placa de um Ford Territory 1.5 turbo 2026'],['','<b class="t">Para o cliente</b>Para o seu Ford Territory 2026, o óleo indicado é o 5W-30 (4,8 litros). Temos na loja: Ipiranga F1 Master Sintético SP 5W-30, R$ 79,90 o litro.'],['','<b class="t">Para a equipe</b>Óleo 5W-30, 4,8 litros. O produto da loja atende: a ficha traz Ford WSS-M2C961-A1. Filtro sem código confirmado, confira pela peça que sair. Conforme o manual da Ford.']]],
+ ['Sem a placa',[['eu','Que óleo vai no Argo?'],['','Qual é o ano e o motor? O óleo pode mudar.'],['eu','2021, 1.0'],['','<b class="t">Para a equipe</b>Óleo 0W-20, 2,54 litros com filtro. Conforme as tabelas de aplicação.']]],
+ ['Produto não confirmado',[['eu','Tem na loja para esse Argo?'],['','<b class="t">Para o cliente</b>Para o seu Argo 2021, o óleo indicado é o 0W-20 (2,54 litros). A equipe confirma o produto para você.'],['','<b class="t">Para a equipe</b>Não achei na ficha dos produtos da loja a norma pedida. Confira o rótulo antes de oferecer.']]]];
+abas('ctabs',CH.map(c=>c[0]),i=>{$('chat').innerHTML='<header>Jet Oil, equipe<small>Grupo de WhatsApp com o Bartô</small></header>'+CH[i][1].map((m,j)=>`<div class="bal ${m[0]}" style="--d:${j*.35}s">${m[1]}</div>`).join('')});
+
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const lk=[...document.querySelectorAll('#nav a')],sc=lk.map(a=>$(a.hash.slice(1)));let at=-2,pd=0;
+function rola(){pd=0;const h=document.documentElement;$('prog').style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;let n=-1;sc.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)n=i});if(n!==at){at=n;lk.forEach((a,i)=>{a.classList.toggle('on',i===n);i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});if(n>=0){const v=$('nav');v.scrollTo({left:lk[n].offsetLeft-v.offsetLeft-v.clientWidth/2+lk[n].offsetWidth/2,behavior:'smooth'})}}}
+addEventListener('scroll',()=>{pd||(pd=requestAnimationFrame(rola))},{passive:true});addEventListener('resize',rola);rola();
+</script>
+</body>
+</html>
